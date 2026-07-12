@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://naoki-mrmt.github.io/keyvoice-site/sitemap.xml
